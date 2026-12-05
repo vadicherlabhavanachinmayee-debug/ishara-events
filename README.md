@@ -1,75 +1,104 @@
-# React + TypeScript + Vite
+# ISHARA — Events & Experiences
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A luxury event planning website designed to showcase elegant celebrations, curated experiences, and personalized event services.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+ISHARA is a fictional luxury event management brand created as a full-stack web development portfolio project. It features an elegant visual identity inspired by Royal Gold and Platinum Silver.
 
-## React Compiler
+The website allows visitors to explore event services, browse a visual gallery, learn about the brand, and submit event enquiries.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Multi-page responsive website
+- Home and brand story pages
+- Event services showcase
+- Image gallery
+- Contact and event enquiry form
+- Backend API for enquiry submissions
+- MySQL database integration
+- Form validation and error handling
+- Responsive desktop and mobile layouts
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Website Pages
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+| Page | Description |
+|---|---|
+| Home | Introduction to ISHARA |
+| Our Story | Brand identity and vision |
+| Services | Event planning services |
+| Gallery | Event inspiration and visuals |
+| Contact | Submit event enquiries |
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Technology Stack
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+**Frontend**
+- React
+- TypeScript
+- Vite
+- CSS
 
+**Backend**
+- Java
+- Spring Boot
+- Spring Data JPA
+- Spring Security
+
+**Database**
+- MySQL
+
+**Development Tools**
+- Visual Studio Code
+- Maven
+- Git and GitHub
+
+## Project Structure
+
+```text
+ishara-events/
+├── src/                  # React frontend
+├── public/               # Public assets
+├── ishara-backend/       # Spring Boot backend
+├── package.json
+├── vite.config.ts
+└── README.md
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## Run Locally
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Frontend
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm install
+npm run dev
 ```
+
+### Backend
+
+Configure the MySQL database and set these environment variables:
+
+```text
+DB_URL=jdbc:mysql://localhost:3306/ishara_db
+DB_USERNAME=your_database_username
+DB_PASSWORD=your_database_password
+```
+
+Then, from the `ishara-backend` directory, run:
+
+```bash
+.\mvnw.cmd spring-boot:run
+```
+
+The frontend runs on the Vite development server, and the backend runs on port 8080 by default.
+
+## Project Purpose
+
+This project demonstrates full-stack development skills, including responsive UI development, REST API integration, backend validation, database connectivity, and form handling.
+
+## Project Status
+
+Core website and enquiry submission functionality implemented. Further enhancements and deployment are planned.
+
+---
+
+**ISHARA — Creating Experiences Worth Remembering.**
